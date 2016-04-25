@@ -52,6 +52,8 @@ The basic site structure is just a simple set of html, css and js. The site is d
 The repository contains `showcases.json` and `courses.json` located under the `datacontent` folder.
 These files are used to generated dynamic content to the website.
 
+The contents for the small modal popup info windows for the courses are fetched from the target repository / website defined in the `url`. The site will automatically try to fetch a file called `jamk_manifest.md` from the url defined in the url of the repository. This kind of behavior only exist for the courses page. Showcases aren't usually managed by a person from the JAMK-IT organization so we want to avoid people from displaying unwanted content in the JAMK-IT github page context. The jamk manifest file can contain a custom url for forwarding the users to do different site than the default url defined in the courses.json by using a tag [target_url=http://example.com] anywhere in the jamk_manifest.md.
+
 * **courses.json** uses the following format
 ```
 {
