@@ -47,7 +47,7 @@ The showcase page presents some of the great things accomplished by the students
 ##Technical
 The basic site structure is just a simple set of html, css and js. The site is designed from scratch and utilizes flexbox for scale-ability. We also use jQuery to simplify the process of content fetching.
 
-**JAMK-IT.github.io updating**
+### JAMK-IT.github.io updating
 
 The repository contains `showcases.json` and `courses.json` located under the `datacontent` folder.
 These files are used to generated dynamic content to the website.
