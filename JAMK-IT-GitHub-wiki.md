@@ -6,7 +6,7 @@ GitHub is component used in the freemium licence model in training platform cont
 
 > Software development consists of many phases. It is better to work efficiently as a team and design and plan your intentions well rather than jump straight to work. In our work this has been allowed by wide variety of tools and components.
 
-![Focus product line](https://github.com/JAMK-IT/reference-product-line/raw/master/images/Focus_toolchain.png)
+<img src="https://github.com/JAMK-IT/reference-product-line/raw/master/images/Focus_toolchain.png" alt="Focus product line" height="400px">
 
 The tools and methods of working are based on the principles of Dev Ops and continuous integration.
 
@@ -14,10 +14,10 @@ The tools and methods of working are based on the principles of Dev Ops and cont
 The repositories and wiki pages make it possible for teams to collaborate during all stages of the development, from planing to final release. This way students will learn the basic DevOps practices.
 
 The repositories can be forked and then worked on by the student teams.
-![Repository cloning](http://i.imgur.com/9BNlNAR.png)
+<img src="http://i.imgur.com/9BNlNAR.png" alt="Repository cloning" height="400px">
 
 Each team can utilize their own [Focus production line](https://github.com/JAMK-IT/reference-product-line) and use the tools they best see fit. This lets them be more flexible and efficient.
-![Repository cloning](http://i.imgur.com/il9QrGFg.png)
+<img src="http://i.imgur.com/il9QrGFg.png" alt="Own product lines" height="400px">
 
 Teacher can still push new content and material to the original repository and the student may fetch new content from the upstream if they wish to do so. 
 
