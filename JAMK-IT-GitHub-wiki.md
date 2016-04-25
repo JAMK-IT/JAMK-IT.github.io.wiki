@@ -25,13 +25,15 @@ This also works the other way around. If the student teams spots something incor
 
 > In learning you will teach, and in teaching you will learn.
 
-## Inner workings of the website
-For efficient management new courses and showcases can added or removed by simply editing the appropriate json formatted file in the `JAMK-IT.github.io` repository. The json format is very simple to understand and so it is really fast to make changes. For details about the format see the [technical part]().
+## JAMK-IT page in general
+For efficient management new courses and showcases can added or removed by simply editing the appropriate json formatted file in the `JAMK-IT.github.io` repository. The json format is very simple to understand and so it is really fast to make changes. For details about the format see the [technical part](#technical).
 
 The general idea is to have a single point of entry for all JAMK-it courses and materials.
+<img src="http://i.imgur.com/odDW973.png" alt="Own product lines" height="400px">
 
 ### Frontpage
 The frontpage is just a simple landing page for users. This page displays the amount of courses and showcases listed in the json files.
+<img src="http://i.imgur.com/DzV2a9n.png" alt="Frontpage" height="400px">
 
 ### Courses
 Courses pages acts as a single point of entry for the courses and materials used in JAMK-IT. This way it is easy for the students to always find the most up to date material. They may come back to check on a course they took two years ago and read the most up-to-date information. No longer the course notes become obsolete!
@@ -41,3 +43,40 @@ The course pages also is a great way of browsing thought the courses JAMK-IT has
 
 ### Showcases
 The showcase page presents some of the great things accomplished by the students during the courses and highlights some JAMK-IT projects and thesis works.
+
+##Technical
+The basic site structure is just a simple set of html, css and js. The site is designed from scratch and utilizes flexbox for scale-ability. We also use jQuery to simplify the process of content fetching.
+
+**JAMK-IT.github.io updating**
+
+The repository contains `showcases.json` and `courses.json` located under the `datacontent` folder.
+These files are used to generated dynamic content to the website.
+
+* **courses.json** uses the following format
+```
+{
+	"repositories": [{
+		"url": "https://github.com/JAMK-IT/IIZP2010-system-project",
+		"name": "IIZP2010 Järjestelmäprojekti"
+	}]
+}
+```
+
+To add a new course you simply add the url of your repository in GitHub and the name you want to display the course in the JAMK-IT page with. The url doesnt need to be a GitHub repository; an external site may also be used, but then JAMK-IT wont be able to fetch fork and star count for that site.
+
+* **showcases.json** uses the following format
+```
+{
+	"showcases": [{
+		"url": "http://n4sjamk.github.io/contriboard/",
+		"name": "Contriboard",
+        "description": "Digitize ideas together while brainstorming. Fast open-source...",
+        "image_url": "https://example.com/showcaseimage.jpeg"
+	}]
+}
+```
+
+url: The location you want the users end up when they click on the showcase. This can be a repository, website or for example Youtube video.
+name: The name you want to display on the showcases page.
+description: The description you want to display on the showcases page.
+image_url: Url to the image you want to display with this showcase item.
